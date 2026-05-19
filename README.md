@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there, I'm Abiodun Oladele 👋
 
-<!--
-**abiodun-oladele/abiodun-oladele** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### HealthTech Developer | Flutter & Data Analysis
 
-Here are some ideas to get you started:
+I’m a software developer with a background in clinical healthcare, combining hands-on experience with strong technical skills. I create data-driven apps that streamline workflows and boost patient outcomes in the health sector.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **🛠️ Tech Stack: Flutter, Dart, Python**
+* **📱 Currently working on**: Building a scalable personal expense tracker with Riverpod for advanced state management.
+* **📊 Learning**: Using Python for health data analytics and operational research.
+* **📫 Contact**: http://www.linkedin.com/in/oladele-abiodun-3b8845219 or abiodunsamdele88@gmaail.com
+
+### ⚡ Recent Focus
+
+I’m passionate about connecting frontline healthcare and digital innovation, making sure the tools I build are not only technically solid but genuinely helpful in real hospital settings.
